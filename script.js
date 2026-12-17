@@ -10,8 +10,8 @@ const CONFIG = {
     {photo:'photos/three.jpg', caption:'You, laughing — my favorite sound'},
     {photo:'photos/4.jpg', caption:'Every moment with you is a gift'},
     {photo:'photos/five.jpg', caption:'Our first day together ♥'},
-    {photo:'photos/six.jpg', caption: 'Among all the lights, your smile is still my favorite♥'},
-    {photo:'photos/seven.jpg', caption: 'One special night, one beautiful memory, and my favorite person 12/15/26♥'}
+    {photo:'photos/six.jpeg', caption: 'Among all the lights, your smile is still my favorite♥'},
+    {photo:'photos/seven.jpeg', caption: 'One special night, one beautiful memory, and my favorite person 12/15/26♥'}
   ]
 };
 // =====================
